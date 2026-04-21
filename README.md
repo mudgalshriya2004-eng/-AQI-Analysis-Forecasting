@@ -1,11 +1,11 @@
-# 🌍 Air Quality Index (AQI) Analysis
+#  Air Quality Index (AQI) Analysis
 
-## 📌 Project Overview
+##  Project Overview
 This project focuses on analyzing Air Quality Index (AQI) data to understand pollution trends, identify major pollutants, and explore patterns across different locations and time periods. The objective is to extract meaningful insights from environmental data using data analysis and visualization techniques.
 
 ---
 
-## 🎯 Objectives
+##  Objectives
 - Analyze AQI trends over time
 - Identify key pollutants affecting air quality
 - Compare pollution levels across different regions
@@ -14,7 +14,7 @@ This project focuses on analyzing Air Quality Index (AQI) data to understand pol
 
 ---
 
-## 🛠 Tools & Technologies Used
+##  Tools & Technologies Used
 - **Python**
 - **Pandas & NumPy** – Data cleaning and preprocessing
 - **Matplotlib & Seaborn** – Data visualization
@@ -22,7 +22,7 @@ This project focuses on analyzing Air Quality Index (AQI) data to understand pol
 
 ---
 
-## 📊 Key Steps Performed
+##  Key Steps Performed
 - Imported and cleaned raw AQI dataset
 - Handled missing values and formatted date/time features
 - Performed Exploratory Data Analysis (EDA)
@@ -32,7 +32,7 @@ This project focuses on analyzing Air Quality Index (AQI) data to understand pol
 
 ---
 
-## 📈 Key Insights
+##  Key Insights
 - Identified peak pollution periods across months/seasons
 - Determined major contributing pollutants
 - Observed correlations between AQI and specific pollutant concentrations
@@ -40,7 +40,7 @@ This project focuses on analyzing Air Quality Index (AQI) data to understand pol
 
 ---
 
-## 🚀 How to Run the Project
+##  How to Run the Project
 1. Clone this repository
 2. Install required libraries:
 • Pandas
